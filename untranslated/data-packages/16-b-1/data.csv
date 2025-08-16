@@ -1,0 +1,8 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,URBANISATION,DISABILITY_STATUS,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2021",VC_VOV_GDSD,768,None,None,None,PT,2025-05-07T00:00:00,2021,12.76
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2024",VC_VOV_GDSD,768,None,None,PD,PT,2025-05-07T00:00:00,2021,18.1
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2025",VC_VOV_GDSD,768,None,None,PWD,PT,2025-05-07T00:00:00,2021,12.2
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2027",VC_VOV_GDSD,768,None,R,None,PT,2025-05-07T00:00:00,2021,16.8
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2026",VC_VOV_GDSD,768,None,U,None,PT,2025-05-07T00:00:00,2021,7.9
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2023",VC_VOV_GDSD,768,F,None,None,PT,2025-05-07T00:00:00,2021,10.4
+2021,A,0,Sample size: 3816,"National Statistical Office - Evaluation de l'ODD16, Indicateurs de base, Togo, 2022",VC_VOV_GDSD,768,M,None,None,PT,2025-05-07T00:00:00,2021,14.6

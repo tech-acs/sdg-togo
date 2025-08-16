@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2020,A,0,"Direction des Ressources en Eau-Ministère de l'eau, de l'équipement rural et de l'hydraulique villageoise",EN_H2O_GRAMBQ,768,PT,2025-03-25T00:00:00,2006-2019,100
+2020,A,0,"Direction des Ressources en Eau-Ministère de l'eau, de l'équipement rural et de l'hydraulique villageoise",EN_H2O_OPAMBQ,768,PT,2025-03-25T00:00:00,2006-2019,100
+2020,A,0,"Direction des Ressources en Eau-Ministère de l'eau, de l'équipement rural et de l'hydraulique villageoise",EN_H2O_RVAMBQ,768,PT,2025-03-25T00:00:00,2006-2019,100
+2020,A,0,"Direction des Ressources en Eau-Ministère de l'eau, de l'équipement rural et de l'hydraulique villageoise",EN_H2O_WBAMBQ,768,PT,2025-03-25T00:00:00,2006-2019,100

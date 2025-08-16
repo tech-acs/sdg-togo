@@ -1,0 +1,89 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01941
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.03001
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06358
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.40438
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.49214
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.58435
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.09492
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.16875
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.8622
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.62053
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.62739
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.31671
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.37692
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.60793
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.74933
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.03724
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.22816
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.84938
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.59447
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.1117
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02615
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00429
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01287
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0001
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00012
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00041
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01262
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02574
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07789
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.04909
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0385
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.04447
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03478
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00716
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00672
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0002
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00032
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.4378
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.24145
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.33413
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.55061
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.71444
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.02995
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,768,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.22103
+2007,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",1201.0
+2008,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",1911.0
+2009,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",4166.0
+2010,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",27225.0
+2011,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",34039.0
+2012,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",41493.0
+2013,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",6915.0
+2014,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",12610.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",66072.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",48763.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",50550.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",26156.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",31899.0
+2020,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",52706.0
+2021,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",66528.0
+2022,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",94282.0
+2023,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,None,NUMBER,2025-03-24T00:00:00,2023,"adsl, ftth, dedicated internet line, wll, Air fiber. L'augmentation du nombre d'abonnés au large bande fixe de 21% en 2023 est portée surtout par l'augmentation du nombre d'abonnés au FTTH (26%)",114272.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",65090.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",46715.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",9000.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",2160.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",363.0
+2020,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",1116.0
+2021,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",9.0
+2022,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",11.0
+2023,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL (abonnement de 512 kbits à 2 Mbits), Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",38.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",967.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",2023.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",6276.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",4054.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",3258.0
+2020,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",3855.0
+2021,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",3088.0
+2022,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",651.0
+2023,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL et à FTTH, Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",625.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",15.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",25.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",35274.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",19941.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",28278.0
+2020,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",47736.0
+2021,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",63431.0
+2022,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",93620.0
+2023,A,0,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP),IT_NET_BBNDN,768,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,"Abonnés à ADSL, FTTH, Wimax et LSI. Données de Togo Telecom, CAFE Informatique, Téolis et de GVA",113609.0

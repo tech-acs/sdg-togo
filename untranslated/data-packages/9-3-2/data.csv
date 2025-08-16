@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,World Bank Enterprise Surveys. Available at https://www.enterprisesurveys.org/,FC_ACC_SSID,768,ISIC4_C,PT,2025-02-27T00:00:00,2023,24.1
+2016,A,0,World Bank Enterprise Surveys. Available at https://www.enterprisesurveys.org/,FC_ACC_SSID,768,ISIC4_C,PT,2025-02-27T00:00:00,2023,19.41
+2023,A,0,World Bank Enterprise Surveys. Available at https://www.enterprisesurveys.org/,FC_ACC_SSID,768,ISIC4_C,PT,2025-02-27T00:00:00,2023,77.92

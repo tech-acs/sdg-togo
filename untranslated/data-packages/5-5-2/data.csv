@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,IC_GEN_MGTL,768,F,Y_GE15,PT,2025-03-15T00:00:00,2022,29.84
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,IC_GEN_MGTL,768,F,Y_GE15,PT,2025-03-15T00:00:00,2022,70.11
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,IC_GEN_MGTL,768,F,Y_GE15,PT,2025-03-15T00:00:00,2022,24.66
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Age coverage - maximum age: 75 years old | Break in series: Methodology revised,LFS - Regional Integrated Survey on Employment and the Informal Sector,IC_GEN_MGTN,768,F,Y_GE15,PT,2025-03-15T00:00:00,2017,29.52

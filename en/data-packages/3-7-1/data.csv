@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Togo 2017 Multiple Indicator Cluster Survey,SH_FPL_MTMM,768,F,Y15T49,PT,2025-03-12T00:00:00,2017,26.1
+2013,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Togo 2017 Multiple Indicator Cluster Survey,SH_FPL_MTMM,768,F,Y15T49,PT,2025-03-12T00:00:00,2017,37.4
+2017,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Togo 2017 Multiple Indicator Cluster Survey,SH_FPL_MTMM,768,F,Y15T49,PT,2025-03-12T00:00:00,2017,39.6

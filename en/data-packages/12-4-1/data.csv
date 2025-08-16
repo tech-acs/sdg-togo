@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRBASEL,768,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRBASEL,768,PT,2025-03-21T00:00:00,2020-2024,60.0
+2025,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRBASEL,768,PT,2025-03-21T00:00:00,2020-2024,20.0
+2020,A,0,"Ministère de l'Environnement, du Développement Durable et de la Protection de la Nature",SG_HAZ_CMRMNMT,768,PT,2025-03-25T00:00:00,2020-2024,66.67
+2025,A,0,"Ministère de l'Environnement, du Développement Durable et de la Protection de la Nature",SG_HAZ_CMRMNMT,768,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,Bureau National Ozone (BNO),SG_HAZ_CMRMNTRL,768,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Bureau National Ozone (BNO),SG_HAZ_CMRMNTRL,768,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Bureau National Ozone (BNO),SG_HAZ_CMRMNTRL,768,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRROTDAM,768,PT,2025-03-21T00:00:00,2020-2024,73.0
+2020,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRROTDAM,768,PT,2025-03-21T00:00:00,2020-2024,90.0
+2025,A,0,Ministère de l'Environnement et de Ressources Forestières,SG_HAZ_CMRROTDAM,768,PT,2025-03-21T00:00:00,2020-2024,95.08
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,768,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,768,PT,2025-03-21T00:00:00,2020-2024,38.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,768,PT,2025-03-21T00:00:00,2020-2024,40.0
